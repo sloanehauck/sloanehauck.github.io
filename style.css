@@ -361,3 +361,105 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+/* =================================
+   PROFESSIONAL EXPERIENCE TIMELINE
+================================= */
+
+.resume-timeline {
+  position: relative;
+  margin: 35px 0 20px 8px;
+  padding-left: 30px;
+  border-left: 2px solid #b5d1c6;
+}
+
+.resume-entry {
+  position: relative;
+  padding-bottom: 38px;
+}
+
+.resume-entry:last-child {
+  padding-bottom: 5px;
+}
+
+/* Timeline circles */
+
+.resume-entry::before {
+  content: "";
+  position: absolute;
+  left: -38px;
+  top: 5px;
+  width: 13px;
+  height: 13px;
+  background: #39877c;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #8eb6a8;
+}
+
+/* Dates */
+
+.resume-date {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: #59877d;
+  margin-bottom: 5px;
+}
+
+/* Job details */
+
+.resume-details h3 {
+  font-size: 21px;
+  margin: 0 0 4px;
+  color: #214b53;
+}
+
+.resume-organization {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  color: #39766d;
+  margin: 3px 0;
+}
+
+.resume-location {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #8a9694;
+  margin: 2px 0 12px;
+}
+
+.resume-details ul {
+  padding-left: 20px;
+  margin-top: 12px;
+}
+
+.resume-details li {
+  font-size: 14px;
+  color: #5d6d70;
+  padding: 3px 0;
+  line-height: 1.7;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 700px) {
+
+  .resume-timeline {
+    margin-left: 5px;
+    padding-left: 22px;
+  }
+
+  .resume-entry::before {
+    left: -30px;
+  }
+
+  .resume-details h3 {
+    font-size: 19px;
+  }
+
+  .resume-details li {
+    font-size: 13px;
+  }
+}
