@@ -102,7 +102,7 @@ nav a {
       rgba(15, 53, 62, 0.25),
       rgba(15, 53, 62, 0.25)
     ),
-    url("assets/ocean-banner.jpg");
+    url("assets/ocean-banner.jpeg");
   background-size: cover;
   background-position: center 55%;
   display: flex;
