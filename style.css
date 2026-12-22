@@ -1,21 +1,24 @@
-
+```css
 /* =================================
-   COLOR PALETTE
+   COLOR PALETTE — COASTAL SUNSET
 ================================= */
 
 :root {
-  --taupe: #6F5E53;
-  --forest: #034C3C;
-  --blue: #84A9C0;
-  --cream: #FFEAD0;
-  --navy: #141B41;
+  --taupe: #8C7774;
+  --forest: #A76570;
+  --blue: #8FA3C4;
+  --cream: #F3DFDA;
+  --navy: #263449;
 
-  --background: #F5F8FA;
+  --background: #FBF5EF;
   --white: #FFFFFF;
-  --light-blue: #EAF1F5;
-  --border: #DCE5EB;
-  --text: #354452;
-  --muted: #71808C;
+  --light-blue: #EEF1F6;
+  --border: #E8DCD9;
+  --text: #344052;
+  --muted: #777D87;
+
+  --rose: #D18D96;
+  --slate: #788797;
 }
 
 /* =================================
@@ -72,7 +75,7 @@ a {
 }
 
 a:hover {
-  color: var(--blue);
+  color: var(--rose);
   text-decoration: underline;
 }
 
@@ -116,7 +119,7 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--navy);
+  color: var(--rose);
   text-decoration: none;
 }
 
@@ -129,8 +132,8 @@ nav a:hover {
   background-color: var(--navy);
   background-image:
     linear-gradient(
-      rgba(20, 27, 65, 0.38),
-      rgba(20, 27, 65, 0.38)
+      rgba(38, 52, 73, 0.25),
+      rgba(38, 52, 73, 0.25)
     ),
     url("assets/ocean-banner.jpeg");
   background-size: cover;
@@ -213,7 +216,7 @@ nav a:hover {
 }
 
 .button-outline:hover {
-  background: var(--light-blue);
+  background: var(--cream);
   color: var(--navy);
 }
 
@@ -245,7 +248,7 @@ nav a:hover {
 
 .publication {
   padding-left: 18px;
-  border-left: 2px solid var(--blue);
+  border-left: 2px solid var(--rose);
 }
 
 .publication p {
@@ -318,7 +321,7 @@ nav a:hover {
 
 footer {
   background: var(--navy);
-  color: #DCE5EB;
+  color: #E8DCD9;
   text-align: center;
   padding: 22px;
   font-family: Arial, sans-serif;
@@ -341,14 +344,14 @@ footer {
   border-radius: 4px;
   overflow: hidden;
   background: var(--white);
-  box-shadow: 0 3px 14px rgba(20, 27, 65, 0.035);
+  box-shadow: 0 3px 14px rgba(38, 52, 73, 0.045);
   transition: transform 0.2s ease,
               box-shadow 0.2s ease;
 }
 
 .research-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 7px 20px rgba(20, 27, 65, 0.08);
+  box-shadow: 0 7px 20px rgba(38, 52, 73, 0.09);
 }
 
 .research-card img {
@@ -408,7 +411,7 @@ footer {
   top: 5px;
   width: 13px;
   height: 13px;
-  background: var(--forest);
+  background: var(--rose);
   border: 3px solid var(--background);
   border-radius: 50%;
   box-shadow: 0 0 0 1px var(--blue);
@@ -473,7 +476,7 @@ footer {
 .education-card {
   background: var(--white);
   border: 1px solid var(--border);
-  border-top: 3px solid var(--blue);
+  border-top: 3px solid var(--rose);
   border-radius: 4px;
   padding: 25px;
 }
@@ -595,3 +598,4 @@ footer {
     font-size: 13px;
   }
 }
+```
