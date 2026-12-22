@@ -1,5 +1,25 @@
 
 /* =================================
+   COLOR PALETTE
+================================= */
+
+:root {
+  --taupe: #6F5E53;
+  --forest: #034C3C;
+  --blue: #84A9C0;
+  --cream: #FFEAD0;
+  --navy: #141B41;
+
+  --background: #FFEAD0;
+  --surface: #FFF5E9;
+  --surface-blue: #E7EFF3;
+  --border: #D8D9D3;
+
+  --text: #383D4B;
+  --muted: #6F5E53;
+}
+
+/* =================================
    GLOBAL STYLING
 ================================= */
 
@@ -13,8 +33,8 @@ html {
 
 body {
   margin: 0;
-  background: #ffffff;
-  color: #37494d;
+  background: var(--background);
+  color: var(--text);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 16px;
   line-height: 1.7;
@@ -31,7 +51,7 @@ h1, h2, h3 {
 }
 
 h1, h2 {
-  color: #183e49;
+  color: var(--navy);
 }
 
 h2 {
@@ -40,18 +60,18 @@ h2 {
 }
 
 h3 {
-  color: #28766f;
+  color: var(--forest);
   font-size: 19px;
   margin-bottom: 5px;
 }
 
 a {
-  color: #39877c;
+  color: var(--forest);
   text-decoration: none;
 }
 
 a:hover {
-  color: #183e49;
+  color: var(--navy);
   text-decoration: underline;
 }
 
@@ -60,8 +80,8 @@ a:hover {
 ================================= */
 
 .site-header {
-  background: white;
-  border-bottom: 1px solid #e4ece8;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
 }
 
 .nav-container {
@@ -75,7 +95,7 @@ a:hover {
 
 .site-title {
   font-size: 27px;
-  color: #183e49;
+  color: var(--navy);
 }
 
 nav {
@@ -87,7 +107,11 @@ nav {
 nav a {
   font-family: Arial, sans-serif;
   font-size: 12px;
-  color: #52676b;
+  color: var(--forest);
+}
+
+nav a:hover {
+  color: var(--blue);
 }
 
 /* =================================
@@ -96,11 +120,11 @@ nav a {
 
 .banner {
   height: 165px;
-  background-color: #285b67;
+  background-color: var(--navy);
   background-image:
     linear-gradient(
-      rgba(15, 53, 62, 0.25),
-      rgba(15, 53, 62, 0.25)
+      rgba(20, 27, 65, 0.30),
+      rgba(20, 27, 65, 0.30)
     ),
     url("assets/ocean-banner.jpeg");
   background-size: cover;
@@ -116,7 +140,7 @@ nav a {
 }
 
 .banner p {
-  color: white;
+  color: var(--cream);
   font-family: Arial, sans-serif;
   font-size: 12px;
   letter-spacing: 2px;
@@ -136,7 +160,7 @@ nav a {
 }
 
 .subtitle {
-  color: #4e847a;
+  color: var(--forest);
   font-family: Arial, sans-serif;
   font-size: 13px;
   margin-top: 3px;
@@ -151,24 +175,30 @@ nav a {
 
 .button {
   display: inline-block;
-  background: #39877c;
-  color: white;
+  background: var(--navy);
+  color: var(--cream);
   padding: 9px 17px;
   border-radius: 4px;
   font-family: Arial, sans-serif;
   font-size: 12px;
+  transition: background 0.2s ease;
 }
 
 .button:hover {
-  background: #245d58;
+  background: var(--forest);
   color: white;
   text-decoration: none;
 }
 
 .button-outline {
-  background: white;
-  border: 1px solid #39877c;
-  color: #39877c;
+  background: transparent;
+  border: 1px solid var(--navy);
+  color: var(--navy);
+}
+
+.button-outline:hover {
+  background: var(--blue);
+  color: var(--navy);
 }
 
 /* =================================
@@ -177,7 +207,7 @@ nav a {
 
 .section {
   padding: 32px 0;
-  border-top: 1px solid #e6ece9;
+  border-top: 1px solid var(--border);
 }
 
 .education-item,
@@ -190,7 +220,7 @@ nav a {
 }
 
 .meta {
-  color: #66877f;
+  color: var(--taupe);
   font-family: Arial, sans-serif;
   font-size: 12px;
   margin-top: 2px;
@@ -198,7 +228,7 @@ nav a {
 
 .publication {
   padding-left: 15px;
-  border-left: 3px solid #a1c4b6;
+  border-left: 3px solid var(--blue);
 }
 
 .publication p {
@@ -211,11 +241,11 @@ nav a {
   flex-wrap: wrap;
   gap: 8px;
   padding: 12px 0;
-  border-bottom: 1px solid #e9eeeb;
+  border-bottom: 1px solid var(--border);
 }
 
 .simple-item span {
-  color: #71817e;
+  color: var(--muted);
   font-size: 14px;
 }
 
@@ -231,12 +261,14 @@ nav a {
 
 .skill-group {
   padding: 18px;
-  background: #f1f6f3;
+  background: var(--surface-blue);
   border-radius: 5px;
+  border: 1px solid #D3E0E7;
 }
 
 .skill-group h3 {
   margin-top: 0;
+  color: var(--navy);
 }
 
 .tags {
@@ -247,8 +279,8 @@ nav a {
 }
 
 .tags span {
-  background: #e0ede7;
-  color: #39766d;
+  background: var(--blue);
+  color: var(--navy);
   padding: 5px 10px;
   border-radius: 3px;
   font-family: Arial, sans-serif;
@@ -268,8 +300,8 @@ nav a {
 ================================= */
 
 footer {
-  background: #183e49;
-  color: #dce8e4;
+  background: var(--navy);
+  color: var(--cream);
   text-align: center;
   padding: 18px;
   font-family: Arial, sans-serif;
@@ -281,7 +313,6 @@ footer {
 ================================= */
 
 @media (max-width: 700px) {
-
   .nav-container {
     flex-direction: column;
     align-items: flex-start;
@@ -309,7 +340,9 @@ footer {
   }
 }
 
-/* RESEARCH PROJECT CARDS */
+/* =================================
+   RESEARCH PROJECT CARDS
+================================= */
 
 .research-grid {
   display: grid;
@@ -318,11 +351,11 @@ footer {
 }
 
 .research-card {
-  border: 1px solid #e1eae6;
+  border: 1px solid var(--border);
   border-radius: 6px;
   overflow: hidden;
-  background: #ffffff;
-  box-shadow: 0 3px 12px rgba(30, 66, 65, 0.05);
+  background: var(--surface);
+  box-shadow: 0 3px 12px rgba(20, 27, 65, 0.07);
   transition: transform 0.2s ease;
 }
 
@@ -343,11 +376,12 @@ footer {
 
 .research-content h3 {
   line-height: 1.4;
+  color: var(--navy);
 }
 
 .research-content p:not(.meta) {
   font-size: 14px;
-  color: #68767a;
+  color: var(--muted);
 }
 
 .research-content > a {
@@ -370,7 +404,7 @@ footer {
   position: relative;
   margin: 35px 0 20px 8px;
   padding-left: 30px;
-  border-left: 2px solid #b5d1c6;
+  border-left: 2px solid var(--blue);
 }
 
 .resume-entry {
@@ -391,10 +425,10 @@ footer {
   top: 5px;
   width: 13px;
   height: 13px;
-  background: #39877c;
-  border: 3px solid #ffffff;
+  background: var(--forest);
+  border: 3px solid var(--background);
   border-radius: 50%;
-  box-shadow: 0 0 0 1px #8eb6a8;
+  box-shadow: 0 0 0 1px var(--blue);
 }
 
 /* Dates */
@@ -403,7 +437,7 @@ footer {
   font-family: Arial, sans-serif;
   font-size: 12px;
   letter-spacing: 0.5px;
-  color: #59877d;
+  color: var(--taupe);
   margin-bottom: 5px;
 }
 
@@ -412,21 +446,21 @@ footer {
 .resume-details h3 {
   font-size: 21px;
   margin: 0 0 4px;
-  color: #214b53;
+  color: var(--navy);
 }
 
 .resume-organization {
   font-family: Arial, sans-serif;
   font-size: 14px;
   font-weight: bold;
-  color: #39766d;
+  color: var(--forest);
   margin: 3px 0;
 }
 
 .resume-location {
   font-family: Arial, sans-serif;
   font-size: 12px;
-  color: #8a9694;
+  color: var(--taupe);
   margin: 2px 0 12px;
 }
 
@@ -437,7 +471,7 @@ footer {
 
 .resume-details li {
   font-size: 14px;
-  color: #5d6d70;
+  color: var(--text);
   padding: 3px 0;
   line-height: 1.7;
 }
@@ -445,7 +479,6 @@ footer {
 /* Mobile adjustments */
 
 @media (max-width: 700px) {
-
   .resume-timeline {
     margin-left: 5px;
     padding-left: 22px;
@@ -476,9 +509,9 @@ footer {
 }
 
 .education-card {
-  background: #f1f6f3;
-  border: 1px solid #e0ebe5;
-  border-top: 3px solid #6e9f91;
+  background: var(--surface-blue);
+  border: 1px solid #D3E0E7;
+  border-top: 3px solid var(--blue);
   border-radius: 5px;
   padding: 25px;
 }
@@ -487,40 +520,40 @@ footer {
   font-family: Arial, sans-serif;
   font-size: 11px;
   letter-spacing: 1.2px;
-  color: #54877a;
+  color: var(--forest);
   margin: 0 0 10px;
 }
 
 .education-card h3 {
   font-size: 23px;
-  color: #183e49;
+  color: var(--navy);
   margin: 0;
 }
 
 .education-school {
   font-family: Arial, sans-serif;
   font-size: 12px;
-  color: #71827f;
+  color: var(--taupe);
   margin: 3px 0 15px;
 }
 
 .education-degree {
   font-size: 16px;
-  color: #39766d;
+  color: var(--forest);
   font-weight: bold;
   margin-bottom: 12px;
 }
 
 .education-details {
-  border-top: 1px solid #d9e5df;
-  border-bottom: 1px solid #d9e5df;
+  border-top: 1px solid #CAD8DF;
+  border-bottom: 1px solid #CAD8DF;
   padding: 10px 0;
 }
 
 .education-details p {
   font-size: 13px;
   margin: 4px 0;
-  color: #52676b;
+  color: var(--text);
 }
 
 .education-project {
@@ -530,17 +563,18 @@ footer {
 .education-project strong {
   font-family: Arial, sans-serif;
   font-size: 12px;
-  color: #39766d;
+  color: var(--forest);
 }
 
 .education-project p {
   font-size: 13px;
-  color: #637477;
+  color: var(--muted);
   line-height: 1.6;
   margin-bottom: 0;
 }
 
 /* MOBILE */
+
 @media (max-width: 700px) {
   .education-grid {
     grid-template-columns: 1fr;
