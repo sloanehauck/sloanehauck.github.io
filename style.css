@@ -3,22 +3,6 @@
    GLOBAL STYLING
 ================================= */
 
-:root {
-  --navy: #243B53;
-  --ocean-blue: #527B96;
-  --blue: #84A9C0;
-  --misty-blue: #B7C9D8;
-
-  --background: #FBFAF8;
-  --white: #FFFFFF;
-  --light-blue: #EDF3F7;
-  --pale-blue: #DCE7EE;
-
-  --border: #DCE7EE;
-  --text: #465867;
-  --muted: #71808C;
-}
-
 * {
   box-sizing: border-box;
 }
@@ -29,8 +13,8 @@ html {
 
 body {
   margin: 0;
-  background: var(--background);
-  color: var(--text);
+  background: #ffffff;
+  color: #465867;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 16px;
   line-height: 1.7;
@@ -47,7 +31,7 @@ h1, h2, h3 {
 }
 
 h1, h2 {
-  color: var(--navy);
+  color: #243B53;
 }
 
 h2 {
@@ -56,19 +40,18 @@ h2 {
 }
 
 h3 {
-  color: var(--navy);
+  color: #527B96;
   font-size: 19px;
   margin-bottom: 5px;
 }
 
 a {
-  color: var(--ocean-blue);
+  color: #527B96;
   text-decoration: none;
-  transition: color 0.2s ease;
 }
 
 a:hover {
-  color: var(--navy);
+  color: #243B53;
   text-decoration: underline;
 }
 
@@ -77,8 +60,8 @@ a:hover {
 ================================= */
 
 .site-header {
-  background: var(--white);
-  border-bottom: 1px solid var(--border);
+  background: white;
+  border-bottom: 1px solid #DCE7EE;
 }
 
 .nav-container {
@@ -92,7 +75,7 @@ a:hover {
 
 .site-title {
   font-size: 27px;
-  color: var(--navy);
+  color: #243B53;
 }
 
 nav {
@@ -104,12 +87,7 @@ nav {
 nav a {
   font-family: Arial, sans-serif;
   font-size: 12px;
-  color: var(--muted);
-}
-
-nav a:hover {
-  color: var(--ocean-blue);
-  text-decoration: none;
+  color: #71808C;
 }
 
 /* =================================
@@ -118,11 +96,11 @@ nav a:hover {
 
 .banner {
   height: 165px;
-  background-color: var(--navy);
+  background-color: #243B53;
   background-image:
     linear-gradient(
-      rgba(36, 59, 83, 0.20),
-      rgba(36, 59, 83, 0.20)
+      rgba(36, 59, 83, 0.25),
+      rgba(36, 59, 83, 0.25)
     ),
     url("assets/ocean-banner.jpeg");
   background-size: cover;
@@ -158,7 +136,7 @@ nav a:hover {
 }
 
 .subtitle {
-  color: var(--ocean-blue);
+  color: #84A9C0;
   font-family: Arial, sans-serif;
   font-size: 13px;
   margin-top: 3px;
@@ -171,36 +149,26 @@ nav a:hover {
   margin-top: 22px;
 }
 
-/* =================================
-   BUTTONS
-================================= */
-
 .button {
   display: inline-block;
-  background: var(--ocean-blue);
+  background: #527B96;
   color: white;
   padding: 9px 17px;
   border-radius: 4px;
   font-family: Arial, sans-serif;
   font-size: 12px;
-  transition: background 0.2s ease;
 }
 
 .button:hover {
-  background: var(--navy);
+  background: #243B53;
   color: white;
   text-decoration: none;
 }
 
 .button-outline {
   background: white;
-  border: 1px solid var(--blue);
-  color: var(--ocean-blue);
-}
-
-.button-outline:hover {
-  background: var(--light-blue);
-  color: var(--navy);
+  border: 1px solid #527B96;
+  color: #527B96;
 }
 
 /* =================================
@@ -209,7 +177,7 @@ nav a:hover {
 
 .section {
   padding: 32px 0;
-  border-top: 1px solid var(--border);
+  border-top: 1px solid #DCE7EE;
 }
 
 .education-item,
@@ -222,7 +190,7 @@ nav a:hover {
 }
 
 .meta {
-  color: var(--muted);
+  color: #71808C;
   font-family: Arial, sans-serif;
   font-size: 12px;
   margin-top: 2px;
@@ -230,7 +198,7 @@ nav a:hover {
 
 .publication {
   padding-left: 15px;
-  border-left: 3px solid var(--blue);
+  border-left: 3px solid #B7C9D8;
 }
 
 .publication p {
@@ -243,11 +211,11 @@ nav a:hover {
   flex-wrap: wrap;
   gap: 8px;
   padding: 12px 0;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid #DCE7EE;
 }
 
 .simple-item span {
-  color: var(--muted);
+  color: #71808C;
   font-size: 14px;
 }
 
@@ -263,8 +231,7 @@ nav a:hover {
 
 .skill-group {
   padding: 18px;
-  background: var(--light-blue);
-  border: 1px solid var(--border);
+  background: #EDF3F7;
   border-radius: 5px;
 }
 
@@ -280,8 +247,8 @@ nav a:hover {
 }
 
 .tags span {
-  background: var(--pale-blue);
-  color: var(--navy);
+  background: #DCE7EE;
+  color: #527B96;
   padding: 5px 10px;
   border-radius: 3px;
   font-family: Arial, sans-serif;
@@ -301,219 +268,12 @@ nav a:hover {
 ================================= */
 
 footer {
-  background: var(--navy);
-  color: var(--white);
+  background: #243B53;
+  color: #EDF3F7;
   text-align: center;
   padding: 18px;
   font-family: Arial, sans-serif;
   font-size: 12px;
-}
-
-/* =================================
-   RESEARCH PROJECT CARDS
-================================= */
-
-.research-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.research-card {
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  overflow: hidden;
-  background: var(--white);
-  box-shadow: 0 3px 12px rgba(36, 59, 83, 0.06);
-  transition: transform 0.2s ease,
-              box-shadow 0.2s ease;
-}
-
-.research-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 18px rgba(36, 59, 83, 0.10);
-}
-
-.research-card img {
-  display: block;
-  width: 100%;
-  height: 190px;
-  object-fit: cover;
-}
-
-.research-content {
-  padding: 19px;
-}
-
-.research-content h3 {
-  line-height: 1.4;
-}
-
-.research-content p:not(.meta) {
-  font-size: 14px;
-  color: var(--text);
-}
-
-.research-content > a {
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  font-weight: bold;
-}
-
-/* =================================
-   PROFESSIONAL EXPERIENCE TIMELINE
-================================= */
-
-.resume-timeline {
-  position: relative;
-  margin: 35px 0 20px 8px;
-  padding-left: 30px;
-  border-left: 2px solid var(--misty-blue);
-}
-
-.resume-entry {
-  position: relative;
-  padding-bottom: 38px;
-}
-
-.resume-entry:last-child {
-  padding-bottom: 5px;
-}
-
-/* Timeline circles */
-
-.resume-entry::before {
-  content: "";
-  position: absolute;
-  left: -38px;
-  top: 5px;
-  width: 13px;
-  height: 13px;
-  background: var(--ocean-blue);
-  border: 3px solid var(--background);
-  border-radius: 50%;
-  box-shadow: 0 0 0 1px var(--blue);
-}
-
-/* Dates */
-
-.resume-date {
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  letter-spacing: 0.5px;
-  color: var(--ocean-blue);
-  margin-bottom: 5px;
-}
-
-/* Job details */
-
-.resume-details h3 {
-  font-size: 21px;
-  margin: 0 0 4px;
-  color: var(--navy);
-}
-
-.resume-organization {
-  font-family: Arial, sans-serif;
-  font-size: 14px;
-  font-weight: bold;
-  color: var(--ocean-blue);
-  margin: 3px 0;
-}
-
-.resume-location {
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  color: var(--muted);
-  margin: 2px 0 12px;
-}
-
-.resume-details ul {
-  padding-left: 20px;
-  margin-top: 12px;
-}
-
-.resume-details li {
-  font-size: 14px;
-  color: var(--text);
-  padding: 3px 0;
-  line-height: 1.7;
-}
-
-/* =================================
-   EDUCATION CARDS
-================================= */
-
-.education-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
-  margin-top: 20px;
-}
-
-.education-card {
-  background: var(--light-blue);
-  border: 1px solid var(--border);
-  border-top: 3px solid var(--blue);
-  border-radius: 5px;
-  padding: 25px;
-}
-
-.education-date {
-  font-family: Arial, sans-serif;
-  font-size: 11px;
-  letter-spacing: 1.2px;
-  color: var(--ocean-blue);
-  margin: 0 0 10px;
-}
-
-.education-card h3 {
-  font-size: 23px;
-  color: var(--navy);
-  margin: 0;
-}
-
-.education-school {
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  color: var(--muted);
-  margin: 3px 0 15px;
-}
-
-.education-degree {
-  font-size: 16px;
-  color: var(--ocean-blue);
-  font-weight: bold;
-  margin-bottom: 12px;
-}
-
-.education-details {
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  padding: 10px 0;
-}
-
-.education-details p {
-  font-size: 13px;
-  margin: 4px 0;
-  color: var(--text);
-}
-
-.education-project {
-  padding-top: 14px;
-}
-
-.education-project strong {
-  font-family: Arial, sans-serif;
-  font-size: 12px;
-  color: var(--ocean-blue);
-}
-
-.education-project p {
-  font-size: 13px;
-  color: var(--text);
-  line-height: 1.6;
-  margin-bottom: 0;
 }
 
 /* =================================
@@ -539,9 +299,7 @@ footer {
     font-size: 29px;
   }
 
-  .skills-grid,
-  .research-grid,
-  .education-grid {
+  .skills-grid {
     grid-template-columns: 1fr;
   }
 
@@ -549,6 +307,144 @@ footer {
     flex-direction: column;
     gap: 2px;
   }
+}
+
+/* RESEARCH PROJECT CARDS */
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.research-card {
+  border: 1px solid #DCE7EE;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 3px 12px rgba(36, 59, 83, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.research-card:hover {
+  transform: translateY(-3px);
+}
+
+.research-card img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.research-content {
+  padding: 19px;
+}
+
+.research-content h3 {
+  line-height: 1.4;
+}
+
+.research-content p:not(.meta) {
+  font-size: 14px;
+  color: #68767a;
+}
+
+.research-content > a {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+@media (max-width: 700px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =================================
+   PROFESSIONAL EXPERIENCE TIMELINE
+================================= */
+
+.resume-timeline {
+  position: relative;
+  margin: 35px 0 20px 8px;
+  padding-left: 30px;
+  border-left: 2px solid #B7C9D8;
+}
+
+.resume-entry {
+  position: relative;
+  padding-bottom: 38px;
+}
+
+.resume-entry:last-child {
+  padding-bottom: 5px;
+}
+
+/* Timeline circles */
+
+.resume-entry::before {
+  content: "";
+  position: absolute;
+  left: -38px;
+  top: 5px;
+  width: 13px;
+  height: 13px;
+  background: #527B96;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #84A9C0;
+}
+
+/* Dates */
+
+.resume-date {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: #527B96;
+  margin-bottom: 5px;
+}
+
+/* Job details */
+
+.resume-details h3 {
+  font-size: 21px;
+  margin: 0 0 4px;
+  color: #243B53;
+}
+
+.resume-organization {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  color: #527B96;
+  margin: 3px 0;
+}
+
+.resume-location {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #71808C;
+  margin: 2px 0 12px;
+}
+
+.resume-details ul {
+  padding-left: 20px;
+  margin-top: 12px;
+}
+
+.resume-details li {
+  font-size: 14px;
+  color: #465867;
+  padding: 3px 0;
+  line-height: 1.7;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 700px) {
 
   .resume-timeline {
     margin-left: 5px;
@@ -565,6 +461,89 @@ footer {
 
   .resume-details li {
     font-size: 13px;
+  }
+}
+
+/* =================================
+   EDUCATION CARDS
+================================= */
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 20px;
+}
+
+.education-card {
+  background: #EDF3F7;
+  border: 1px solid #DCE7EE;
+  border-top: 3px solid #84A9C0;
+  border-radius: 5px;
+  padding: 25px;
+}
+
+.education-date {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  color: #527B96;
+  margin: 0 0 10px;
+}
+
+.education-card h3 {
+  font-size: 23px;
+  color: #243B53;
+  margin: 0;
+}
+
+.education-school {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #71808C;
+  margin: 3px 0 15px;
+}
+
+.education-degree {
+  font-size: 16px;
+  color: #527B96;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.education-details {
+  border-top: 1px solid #DCE7EE;
+  border-bottom: 1px solid #DCE7EE;
+  padding: 10px 0;
+}
+
+.education-details p {
+  font-size: 13px;
+  margin: 4px 0;
+  color: #52676b;
+}
+
+.education-project {
+  padding-top: 14px;
+}
+
+.education-project strong {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #527B96;
+}
+
+.education-project p {
+  font-size: 13px;
+  color: #465867;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+  .education-grid {
+    grid-template-columns: 1fr;
   }
 
   .education-card {
