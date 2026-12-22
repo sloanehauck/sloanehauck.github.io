@@ -599,3 +599,221 @@ footer {
   }
 }
 ```
+```css
+/* =================================
+   COASTAL SUNSET — VISUAL COLOR OVERRIDES
+================================= */
+
+/* Main page */
+body {
+  background: #F5EAE6;
+  color: #344052;
+}
+
+/* Header */
+.site-header {
+  background: #E8D8D9;
+  border-bottom: 1px solid #D7BEC2;
+}
+
+.site-title {
+  color: #263449;
+}
+
+nav a {
+  color: #52647A;
+}
+
+nav a:hover {
+  color: #A76570;
+}
+
+/* Ocean banner */
+.banner {
+  background-image:
+    linear-gradient(
+      rgba(38, 52, 73, 0.12),
+      rgba(38, 52, 73, 0.25)
+    ),
+    url("assets/ocean-banner.jpeg");
+}
+
+/* Introduction */
+.intro {
+  background: #F3DFDA;
+  padding: 55px 5% 45px;
+}
+
+.intro h1 {
+  color: #263449;
+}
+
+.subtitle {
+  color: #A76570;
+}
+
+/* Buttons */
+.button {
+  background: #A76570;
+  color: #FFFFFF;
+  border: 1px solid #A76570;
+}
+
+.button:hover {
+  background: #263449;
+  border-color: #263449;
+}
+
+.button-outline {
+  background: transparent;
+  color: #263449;
+  border: 1px solid #8FA3C4;
+}
+
+.button-outline:hover {
+  background: #DCE3EE;
+  color: #263449;
+}
+
+/* Alternating full-width sections */
+.section {
+  padding: 45px 5%;
+  border-top: 1px solid #E2CFCC;
+}
+
+.section:nth-of-type(even) {
+  background: #E6EAF1;
+}
+
+.section:nth-of-type(odd) {
+  background: #F5E6E2;
+}
+
+.section h2 {
+  color: #263449;
+}
+
+/* Skills */
+.skills-grid {
+  gap: 20px;
+}
+
+.skill-group {
+  background: #DCE3EE;
+  border: 1px solid #C5D0E0;
+  border-radius: 5px;
+}
+
+.skill-group:nth-child(even) {
+  background: #F0DADD;
+  border-color: #E2C3C8;
+}
+
+.skill-group h3 {
+  color: #34465F;
+}
+
+.tags span {
+  background: #FFFFFF;
+  color: #34465F;
+  border: 1px solid #D5DCE7;
+}
+
+/* Research cards */
+.research-card {
+  background: #F0DADD;
+  border: 1px solid #E0C1C7;
+  box-shadow: 0 4px 12px rgba(38, 52, 73, 0.06);
+}
+
+.research-card:nth-child(even) {
+  background: #DCE3EE;
+  border-color: #C5D0E0;
+}
+
+.research-content h3 {
+  color: #263449;
+}
+
+.research-content p:not(.meta) {
+  color: #526174;
+}
+
+.research-content > a {
+  color: #A76570;
+}
+
+/* Experience timeline */
+.resume-timeline {
+  border-left-color: #A9B7CE;
+}
+
+.resume-entry::before {
+  background: #C77F8B;
+  box-shadow: 0 0 0 1px #A9B7CE;
+}
+
+.resume-organization {
+  color: #A76570;
+}
+
+/* Education cards */
+.education-card {
+  background: #F0DADD;
+  border: 1px solid #E0C1C7;
+  border-top: 4px solid #C77F8B;
+}
+
+.education-card:nth-child(even) {
+  background: #DCE3EE;
+  border-color: #C5D0E0;
+  border-top: 4px solid #8FA3C4;
+}
+
+.education-date,
+.education-degree,
+.education-project strong {
+  color: #A76570;
+}
+
+/* Publications */
+.publication {
+  border-left-color: #C77F8B;
+}
+
+/* General content separators */
+.simple-item {
+  border-bottom-color: #D7C5C5;
+}
+
+/* Contact */
+.contact-section {
+  background: #E6EAF1;
+}
+
+/* Footer */
+footer {
+  background: #263449;
+  color: #F3DFDA;
+}
+
+/* Links */
+a {
+  color: #A76570;
+}
+
+a:hover {
+  color: #657D9F;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .intro {
+    padding: 35px 5% 30px;
+  }
+
+  .section {
+    padding: 35px 5%;
+  }
+}
+```
