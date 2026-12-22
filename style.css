@@ -463,3 +463,90 @@ footer {
     font-size: 13px;
   }
 }
+
+/* =================================
+   EDUCATION CARDS
+================================= */
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 20px;
+}
+
+.education-card {
+  background: #f1f6f3;
+  border: 1px solid #e0ebe5;
+  border-top: 3px solid #6e9f91;
+  border-radius: 5px;
+  padding: 25px;
+}
+
+.education-date {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  color: #54877a;
+  margin: 0 0 10px;
+}
+
+.education-card h3 {
+  font-size: 23px;
+  color: #183e49;
+  margin: 0;
+}
+
+.education-school {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #71827f;
+  margin: 3px 0 15px;
+}
+
+.education-degree {
+  font-size: 16px;
+  color: #39766d;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.education-details {
+  border-top: 1px solid #d9e5df;
+  border-bottom: 1px solid #d9e5df;
+  padding: 10px 0;
+}
+
+.education-details p {
+  font-size: 13px;
+  margin: 4px 0;
+  color: #52676b;
+}
+
+.education-project {
+  padding-top: 14px;
+}
+
+.education-project strong {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #39766d;
+}
+
+.education-project p {
+  font-size: 13px;
+  color: #637477;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    padding: 21px;
+  }
+}
