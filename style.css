@@ -550,4 +550,40 @@ footer {
     padding: 21px;
   }
 }
-```
+
+/* =================================
+   INTRODUCTION LAYOUT
+================================= */
+
+.intro-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.intro-text {
+  flex: 1;
+}
+
+.intro-photo {
+  width: 150px;
+  height: 150px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 3px solid #84A9C0;
+  background: #EDF3F7;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+  .intro-container {
+    gap: 20px;
+  }
+
+  .intro-photo {
+    width: 105px;
+    height: 105px;
+  }
+}
+
