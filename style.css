@@ -10,13 +10,12 @@
   --cream: #FFEAD0;
   --navy: #141B41;
 
-  --background: #FFEAD0;
-  --surface: #FFF5E9;
-  --surface-blue: #E7EFF3;
-  --border: #D8D9D3;
-
-  --text: #383D4B;
-  --muted: #6F5E53;
+  --background: #F5F8FA;
+  --white: #FFFFFF;
+  --light-blue: #EAF1F5;
+  --border: #DCE5EB;
+  --text: #354452;
+  --muted: #71808C;
 }
 
 /* =================================
@@ -37,7 +36,7 @@ body {
   color: var(--text);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 16px;
-  line-height: 1.7;
+  line-height: 1.75;
 }
 
 .container {
@@ -57,10 +56,11 @@ h1, h2 {
 h2 {
   font-size: 27px;
   margin-bottom: 22px;
+  letter-spacing: -0.4px;
 }
 
 h3 {
-  color: var(--forest);
+  color: var(--navy);
   font-size: 19px;
   margin-bottom: 5px;
 }
@@ -68,10 +68,11 @@ h3 {
 a {
   color: var(--forest);
   text-decoration: none;
+  transition: color 0.2s ease;
 }
 
 a:hover {
-  color: var(--navy);
+  color: var(--blue);
   text-decoration: underline;
 }
 
@@ -80,7 +81,7 @@ a:hover {
 ================================= */
 
 .site-header {
-  background: var(--surface);
+  background: var(--white);
   border-bottom: 1px solid var(--border);
 }
 
@@ -90,28 +91,33 @@ a:hover {
   align-items: center;
   flex-wrap: wrap;
   gap: 15px;
-  padding: 22px 0;
+  padding: 23px 0;
 }
 
 .site-title {
   font-size: 27px;
   color: var(--navy);
+  letter-spacing: 0.3px;
 }
 
 nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 22px;
 }
 
 nav a {
   font-family: Arial, sans-serif;
-  font-size: 12px;
-  color: var(--forest);
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--muted);
+  transition: color 0.2s ease;
 }
 
 nav a:hover {
-  color: var(--blue);
+  color: var(--navy);
+  text-decoration: none;
 }
 
 /* =================================
@@ -119,12 +125,12 @@ nav a:hover {
 ================================= */
 
 .banner {
-  height: 165px;
+  height: 175px;
   background-color: var(--navy);
   background-image:
     linear-gradient(
-      rgba(20, 27, 65, 0.30),
-      rgba(20, 27, 65, 0.30)
+      rgba(20, 27, 65, 0.38),
+      rgba(20, 27, 65, 0.38)
     ),
     url("assets/ocean-banner.jpeg");
   background-size: cover;
@@ -140,10 +146,11 @@ nav a:hover {
 }
 
 .banner p {
-  color: var(--cream);
+  color: white;
   font-family: Arial, sans-serif;
-  font-size: 12px;
-  letter-spacing: 2px;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
 }
 
 /* =================================
@@ -151,53 +158,62 @@ nav a:hover {
 ================================= */
 
 .intro {
-  padding: 35px 0 20px;
+  padding: 48px 0 35px;
 }
 
 .intro h1 {
-  font-size: 34px;
+  font-size: 38px;
   margin: 0;
+  letter-spacing: -0.8px;
+  line-height: 1.3;
 }
 
 .subtitle {
   color: var(--forest);
   font-family: Arial, sans-serif;
-  font-size: 13px;
-  margin-top: 3px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-top: 8px;
 }
 
 .quick-links {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 22px;
+  margin-top: 25px;
 }
+
+/* =================================
+   BUTTONS
+================================= */
 
 .button {
   display: inline-block;
   background: var(--navy);
-  color: var(--cream);
-  padding: 9px 17px;
-  border-radius: 4px;
+  color: white;
+  padding: 10px 19px;
+  border-radius: 3px;
   font-family: Arial, sans-serif;
-  font-size: 12px;
-  transition: background 0.2s ease;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
 }
 
 .button:hover {
   background: var(--forest);
   color: white;
   text-decoration: none;
+  transform: translateY(-1px);
 }
 
 .button-outline {
   background: transparent;
-  border: 1px solid var(--navy);
+  border: 1px solid var(--blue);
   color: var(--navy);
 }
 
 .button-outline:hover {
-  background: var(--blue);
+  background: var(--light-blue);
   color: var(--navy);
 }
 
@@ -206,7 +222,7 @@ nav a:hover {
 ================================= */
 
 .section {
-  padding: 32px 0;
+  padding: 38px 0;
   border-top: 1px solid var(--border);
 }
 
@@ -220,15 +236,16 @@ nav a:hover {
 }
 
 .meta {
-  color: var(--taupe);
+  color: var(--muted);
   font-family: Arial, sans-serif;
-  font-size: 12px;
-  margin-top: 2px;
+  font-size: 11px;
+  letter-spacing: 0.4px;
+  margin-top: 3px;
 }
 
 .publication {
-  padding-left: 15px;
-  border-left: 3px solid var(--blue);
+  padding-left: 18px;
+  border-left: 2px solid var(--blue);
 }
 
 .publication p {
@@ -240,13 +257,13 @@ nav a:hover {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px;
-  padding: 12px 0;
+  padding: 14px 0;
   border-bottom: 1px solid var(--border);
 }
 
 .simple-item span {
   color: var(--muted);
-  font-size: 14px;
+  font-size: 13px;
 }
 
 /* =================================
@@ -256,14 +273,14 @@ nav a:hover {
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 25px;
+  gap: 22px;
 }
 
 .skill-group {
-  padding: 18px;
-  background: var(--surface-blue);
-  border-radius: 5px;
-  border: 1px solid #D3E0E7;
+  padding: 21px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 4px;
 }
 
 .skill-group h3 {
@@ -279,7 +296,7 @@ nav a:hover {
 }
 
 .tags span {
-  background: var(--blue);
+  background: var(--light-blue);
   color: var(--navy);
   padding: 5px 10px;
   border-radius: 3px;
@@ -292,7 +309,7 @@ nav a:hover {
 ================================= */
 
 .contact-section {
-  padding-bottom: 45px;
+  padding-bottom: 50px;
 }
 
 /* =================================
@@ -301,43 +318,12 @@ nav a:hover {
 
 footer {
   background: var(--navy);
-  color: var(--cream);
+  color: #DCE5EB;
   text-align: center;
-  padding: 18px;
+  padding: 22px;
   font-family: Arial, sans-serif;
-  font-size: 12px;
-}
-
-/* =================================
-   MOBILE RESPONSIVENESS
-================================= */
-
-@media (max-width: 700px) {
-  .nav-container {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  nav {
-    gap: 12px;
-  }
-
-  .banner {
-    height: 120px;
-  }
-
-  .intro h1 {
-    font-size: 29px;
-  }
-
-  .skills-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .simple-item {
-    flex-direction: column;
-    gap: 2px;
-  }
+  font-size: 11px;
+  letter-spacing: 0.4px;
 }
 
 /* =================================
@@ -347,20 +333,22 @@ footer {
 .research-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  gap: 25px;
 }
 
 .research-card {
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 4px;
   overflow: hidden;
-  background: var(--surface);
-  box-shadow: 0 3px 12px rgba(20, 27, 65, 0.07);
-  transition: transform 0.2s ease;
+  background: var(--white);
+  box-shadow: 0 3px 14px rgba(20, 27, 65, 0.035);
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
 }
 
 .research-card:hover {
   transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(20, 27, 65, 0.08);
 }
 
 .research-card img {
@@ -371,7 +359,7 @@ footer {
 }
 
 .research-content {
-  padding: 19px;
+  padding: 21px;
 }
 
 .research-content h3 {
@@ -386,14 +374,9 @@ footer {
 
 .research-content > a {
   font-family: Arial, sans-serif;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: bold;
-}
-
-@media (max-width: 700px) {
-  .research-grid {
-    grid-template-columns: 1fr;
-  }
+  letter-spacing: 0.5px;
 }
 
 /* =================================
@@ -435,9 +418,9 @@ footer {
 
 .resume-date {
   font-family: Arial, sans-serif;
-  font-size: 12px;
-  letter-spacing: 0.5px;
-  color: var(--taupe);
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: var(--muted);
   margin-bottom: 5px;
 }
 
@@ -451,7 +434,7 @@ footer {
 
 .resume-organization {
   font-family: Arial, sans-serif;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: bold;
   color: var(--forest);
   margin: 3px 0;
@@ -459,8 +442,8 @@ footer {
 
 .resume-location {
   font-family: Arial, sans-serif;
-  font-size: 12px;
-  color: var(--taupe);
+  font-size: 11px;
+  color: var(--muted);
   margin: 2px 0 12px;
 }
 
@@ -473,28 +456,7 @@ footer {
   font-size: 14px;
   color: var(--text);
   padding: 3px 0;
-  line-height: 1.7;
-}
-
-/* Mobile adjustments */
-
-@media (max-width: 700px) {
-  .resume-timeline {
-    margin-left: 5px;
-    padding-left: 22px;
-  }
-
-  .resume-entry::before {
-    left: -30px;
-  }
-
-  .resume-details h3 {
-    font-size: 19px;
-  }
-
-  .resume-details li {
-    font-size: 13px;
-  }
+  line-height: 1.75;
 }
 
 /* =================================
@@ -509,16 +471,16 @@ footer {
 }
 
 .education-card {
-  background: var(--surface-blue);
-  border: 1px solid #D3E0E7;
+  background: var(--white);
+  border: 1px solid var(--border);
   border-top: 3px solid var(--blue);
-  border-radius: 5px;
+  border-radius: 4px;
   padding: 25px;
 }
 
 .education-date {
   font-family: Arial, sans-serif;
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: 1.2px;
   color: var(--forest);
   margin: 0 0 10px;
@@ -533,20 +495,20 @@ footer {
 .education-school {
   font-family: Arial, sans-serif;
   font-size: 12px;
-  color: var(--taupe);
+  color: var(--muted);
   margin: 3px 0 15px;
 }
 
 .education-degree {
-  font-size: 16px;
+  font-size: 15px;
   color: var(--forest);
   font-weight: bold;
   margin-bottom: 12px;
 }
 
 .education-details {
-  border-top: 1px solid #CAD8DF;
-  border-bottom: 1px solid #CAD8DF;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
   padding: 10px 0;
 }
 
@@ -562,25 +524,74 @@ footer {
 
 .education-project strong {
   font-family: Arial, sans-serif;
-  font-size: 12px;
+  font-size: 11px;
   color: var(--forest);
+  letter-spacing: 0.3px;
 }
 
 .education-project p {
   font-size: 13px;
   color: var(--muted);
-  line-height: 1.6;
+  line-height: 1.7;
   margin-bottom: 0;
 }
 
-/* MOBILE */
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
 
 @media (max-width: 700px) {
+
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  .banner {
+    height: 120px;
+  }
+
+  .intro {
+    padding: 35px 0 25px;
+  }
+
+  .intro h1 {
+    font-size: 30px;
+  }
+
+  .skills-grid,
+  .research-grid,
   .education-grid {
     grid-template-columns: 1fr;
   }
 
+  .simple-item {
+    flex-direction: column;
+    gap: 2px;
+  }
+
   .education-card {
     padding: 21px;
+  }
+
+  .resume-timeline {
+    margin-left: 5px;
+    padding-left: 22px;
+  }
+
+  .resume-entry::before {
+    left: -30px;
+  }
+
+  .resume-details h3 {
+    font-size: 19px;
+  }
+
+  .resume-details li {
+    font-size: 13px;
   }
 }
